@@ -1,6 +1,6 @@
 |HOW TO USE AFTER INSTALLATION|
 
-cd <location where the folder was installed>
+cd {location where the folder was installed}
 
 py -m venv venv
 
